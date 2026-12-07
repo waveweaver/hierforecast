@@ -1,9 +1,11 @@
 # hierforecast
 
+> **About this fork.** This is a fork of [SlateGitOrg/hierforecast](https://github.com/SlateGitOrg/hierforecast), MIT-licensed, by Sneha Chandra and SlateGit. The code, tests and results below are the upstream project's work; this fork changes only this note, the CI badge and the repository links. See the commit history for authorship.
+
 Hierarchically reconciled energy demand forecasts, scored on pinball loss, so regional forecasts sum exactly to the national figure and the upper tail is right.
 
-[![CI and deployment](https://github.com/SlateGitOrg/hierforecast/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SlateGitOrg/hierforecast/actions/workflows/ci.yml)
-[Live demo](https://slategitorg.github.io/hierforecast/)
+[![CI and deployment](https://github.com/waveweaver/hierforecast/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/waveweaver/hierforecast/actions/workflows/ci.yml)
+[Live demo](https://harshaguntaka.com/hierforecast/)
 
 ![HierForecast desktop deployment](docs/assets/deployed-desktop.png)
 
@@ -40,7 +42,7 @@ Base forecasts are fitted independently per node on a training window. The recon
 Requires Python 3.11+. The core uses only the standard library, so there is nothing to install.
 
 ```bash
-git clone https://github.com/SlateGitOrg/hierforecast
+git clone https://github.com/waveweaver/hierforecast
 cd hierforecast
 python -m unittest discover -s tests -v   # 30 tests, a few seconds
 python -m src.demo                        # full experiment, about 2 s
